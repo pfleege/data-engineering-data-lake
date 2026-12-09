@@ -1,0 +1,21 @@
+[
+  {
+    "product_id": "P1",
+    "name": "Keyboard",
+    "price": 49.9,
+    "tags": ["office", "usb"]
+  },
+  { "product_id": "P2", "name": "Mouse", "price": 19.5, "tags": ["office"] },
+  {
+    "product_id": "P3",
+    "name": "Monitor",
+    "price": 189.0,
+    "tags": ["display"]
+  },
+  {
+    "product_id": "P4",
+    "name": "Webcam",
+    "price": 59.0,
+    "tags": ["video", "usb"]
+  }
+]
