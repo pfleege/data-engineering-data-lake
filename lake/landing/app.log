@@ -1,0 +1,6 @@
+2026-12-01 08:15:02 INFO user=1 action=login
+2026-12-01 08:17:45 INFO user=1 action=order
+2026-12-01 09:02:11 WARN user=2 action=payment_retry
+2026-12-02 10:44:09 ERROR user=3 action=payment_failed
+2026-12-02 10:46:30 INFO user=3 action=order
+2026-12-03 12:00:00 ERROR user=5 action=timeout
