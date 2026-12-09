@@ -1,0 +1,14 @@
+from pathlib import Path
+from pyspark.sql import SparkSession
+
+LAKE = Path(__file__).resolve().parent / "lake"
+LANDING = str(LAKE / "landing")
+
+def get_spark():
+    spark = (SparkSession.builder
+            .appName("data-engineering-data-lake")
+            .master("local[*]")
+            .config("spark.sql.shuffle.partitions", "4")
+            .getOrCreate())
+    spark.sparkContext.setLogLevel("ERROR")
+    return spark
