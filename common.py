@@ -3,6 +3,9 @@ from pyspark.sql import SparkSession
 
 LAKE = Path(__file__).resolve().parent / "lake"
 LANDING = str(LAKE / "landing")
+BRONZE = str(LAKE / "bronze")           # Raw data
+SILVER = str(LAKE / "silver")           # Cleansed/refined data
+GOLD = str(LAKE / "gold")               # Consumption-ready data
 
 def get_spark():
     spark = (SparkSession.builder
