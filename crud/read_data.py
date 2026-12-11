@@ -1,7 +1,7 @@
 import pandas as pd
 
-customers = pd.read_parquet("lake/bronze/customers")
-print(customers)
+orders_pre = pd.read_parquet("lake/bronze/orders")
+print(orders_pre)
 
-orders = pd.read_parquet("lake/silver/customers")
+orders = pd.read_parquet("lake/silver/orders")
 print(orders)
