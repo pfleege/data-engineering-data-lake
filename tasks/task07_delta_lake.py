@@ -14,13 +14,18 @@ spark = configure_spark_with_delta_pip(builder).getOrCreate()
 spark.sparkContext.setLogLevel("ERROR")
 
 path = f"{SILVER}/orders_delta"
-spark.read.parquet(f"{SILVER}/orders").write.format("delta").mode("overwrite").save(path)
+# spark.read.parquet(f"{SILVER}/orders").write.format("delta").mode("overwrite").save(path)
 
-spark.sql(f"UPDATE delta.`{path}` SET status = 'shipped' WHERE order_id = 105")
-spark.sql(f"DELETE FROM delta.`{path}` WHERE order_id = 106")
+# spark.sql(f"UPDATE delta.`{path}` SET status = 'shipped' WHERE order_id = 105")
+# spark.sql(f"DELETE FROM delta.`{path}` WHERE order_id = 106")
+# spark.read.format("delta").load(path).orderBy("order_id").show()
+
+# spark.sql(f"DESCRIBE HISTORY delta.`{path}`").select("version", "operation").show()
+
+# # Review history version
+spark.read.format("delta").option("versionAsOf", 0).load(path).show()
+
+# # Revert back to original
+spark.sql(f"RESTORE TABLE delta.`{path}` TO VERSION AS OF 0")
 spark.read.format("delta").load(path).orderBy("order_id").show()
-
-spark.sql(f"DESCRIBE HISTORY delta.`{path}`").select("version", "operation").show()
-
-# Review history version
-spark.read.format("delta").option("versionAsOf", 1).load(path).show()
+spark.sql(f"DESCRIBE HISTORY delta.`{path}`").select("version", "timestamp", "operation").show(truncate=False)
