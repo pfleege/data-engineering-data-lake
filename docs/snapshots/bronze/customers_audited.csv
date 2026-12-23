@@ -1,0 +1,7 @@
+customer_id,name,city,email,signup_date,_source_file,_ingested_at,ingest_date
+1,Anna Virtanen,Helsinki,anna@example.com,2026-01-15,customers.csv,2026-12-22 16:41:13.339028,2026-12-22
+2,Ben Korhonen,espoo,ben@example.com,2026-02-20,customers.csv,2026-12-22 16:41:13.339028,2026-12-22
+2,Ben Korhonen,espoo,ben@example.com,2026-02-20,customers.csv,2026-12-22 16:41:13.339028,2026-12-22
+3,  Cara Nieminen ,Tampere,cara@example.com,2026-03-05,customers.csv,2026-12-22 16:41:13.339028,2026-12-22
+4,Dan Laine,Turku,,2026-04-11,customers.csv,2026-12-22 16:41:13.339028,2026-12-22
+5,Eva Heikkinen,HELSINKI,eva@example.com,2026-05-30,customers.csv,2026-12-22 16:41:13.339028,2026-12-22

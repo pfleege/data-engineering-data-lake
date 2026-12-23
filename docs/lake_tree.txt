@@ -1,0 +1,49 @@
+lake/
+├── bronze/
+│   ├── customers/
+│   │   └── [1 parquet file]
+│   ├── customers_audited/
+│   │   └── ingest_date=2026-12-22/
+│   │       └── [1 parquet file]
+│   ├── logs/
+│   │   └── [1 parquet file]
+│   ├── orders/
+│   │   └── [1 parquet file]
+│   ├── orders_audited/
+│   │   └── ingest_date=2026-12-22/
+│   │       └── [1 parquet file]
+│   └── products/
+│       └── [1 parquet file]
+├── gold/
+│   ├── dim_customer/
+│   │   └── [1 parquet file]
+│   ├── dim_product/
+│   │   └── [1 parquet file]
+│   ├── fct_orders/
+│   │   └── [2 parquet files]
+│   └── revenue_by_city/
+│       └── [1 parquet file]
+├── landing/
+│   ├── app.log
+│   ├── customers.csv
+│   ├── orders.jsonl
+│   ├── orders_batch2.jsonl
+│   └── products.json
+├── quarantine/
+│   └── orders_batch2/
+│       └── [1 parquet file]
+└── silver/
+    ├── customers/
+    │   └── [1 parquet file]
+    ├── orders/
+    │   ├── order_date=2026-12-02/
+    │   │   └── [1 parquet file]
+    │   ├── order_date=2026-12-03/
+    │   │   └── [1 parquet file]
+    │   └── order_date=2026-12-10/
+    │       └── [2 parquet files]
+    ├── orders_batch2/
+    │   └── [1 parquet file]
+    └── orders_delta/
+        ├── _delta_log/  [7 commits]
+        └── [8 parquet files]

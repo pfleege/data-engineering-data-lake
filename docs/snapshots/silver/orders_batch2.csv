@@ -1,0 +1,4 @@
+product_id,customer_id,order_date,order_id,quantity,status
+P1,1,2026-12-05,109,2,pending
+P2,3,2026-12-05,110,1,shipped
+P1,1,2026-12-06,115,1,shipped

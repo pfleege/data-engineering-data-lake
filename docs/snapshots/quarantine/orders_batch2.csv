@@ -1,0 +1,5 @@
+product_id,customer_id,order_date,order_id,quantity,status,_reject_reasons,_rejected_at
+P9,2,2026-12-05,111,0,pending,"unknown_product,bad_quantity",2026-12-23 05:37:36.617079
+P3,,2026-12-06,112,1,pending,missing_customer,2026-12-23 05:37:36.617079
+P3,4,2026-12-06,113,-1,shipped,bad_quantity,2026-12-23 05:37:36.617079
+P4,5,2026-12-06,114,1,teleported,bad_status,2026-12-23 05:37:36.617079

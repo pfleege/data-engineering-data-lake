@@ -1,0 +1,6 @@
+order_id,customer_id,product_id,order_date,status,quantity,unit_price,line_amount
+103,3,P3,2026-12-02,shipped,1,189.0,189.0
+105,5,P4,2026-12-03,pending,1,59.0,59.0
+106,4,P1,2026-12-03,shipped,2,49.9,99.8
+107,2,P3,2026-12-10,pending,1,189.0,189.0
+108,5,P2,2026-12-10,pending,4,19.5,78.0

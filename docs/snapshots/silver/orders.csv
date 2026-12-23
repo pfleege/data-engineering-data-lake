@@ -1,0 +1,6 @@
+customer_id,order_id,product_id,quantity,status,order_date
+3,103,P3,1,shipped,2026-12-02
+5,105,P4,1,pending,2026-12-03
+4,106,P1,2,shipped,2026-12-03
+2,107,P3,1,pending,2026-12-10
+5,108,P2,4,pending,2026-12-10

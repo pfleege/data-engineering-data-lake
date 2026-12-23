@@ -1,0 +1,6 @@
+customer_id,name,city,email,signup_date,email_domain
+1,Anna Virtanen,Helsinki,anna@example.com,2026-01-15,example.com
+2,Ben Korhonen,Espoo,ben@example.com,2026-02-20,example.com
+3,Cara Nieminen,Tampere,cara@example.com,2026-03-05,example.com
+4,Dan Laine,Turku,unknown,2026-04-11,
+5,Eva Heikkinen,Helsinki,eva@example.com,2026-05-30,example.com
