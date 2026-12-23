@@ -17,8 +17,8 @@ checked = batch.join(products, "product_id", "left")
 rules = F.array(
     F.when(F.col("customer_id").isNull(), "missing_customer"),
     F.when(F.col("product_name").isNull(), "unknown_product"),
-    F.when(F.col("quantity") <= 0, "bad_quantity"),
-    F.when(~F.col("status").isin("pending", "shipped", "cancelled"), "bad_status"),
+    F.when(F.col("quantity").isNull() | (F.col("quantity") <= 0), "bad_quantity"),
+    F.when(F.col("status").isNull() | ~F.col("status").isin("pending", "shipped", "cancelled"), "bad_status"),
 )
 checked = checked.withColumn("_reject_reasons", F.filter(rules, lambda r: r.isNotNull()))
 
