@@ -7,6 +7,7 @@ BRONZE = str(LAKE / "bronze")           # Raw data
 SILVER = str(LAKE / "silver")           # Cleansed/refined data
 GOLD = str(LAKE / "gold")               # Consumption-ready data
 STAGING = str(LAKE / "_staging")        # Use underscore so that folder is hidden when Spark reads parent folder
+QUARANTINE = str(LAKE / "quarantine")   # Bad data gets sent here
 
 def get_spark():
     spark = (SparkSession.builder

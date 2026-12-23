@@ -1,0 +1,7 @@
+{"order_id":109,"customer_id":1,"product_id":"P1","quantity":2,"order_date":"2026-12-05","status":"pending"}
+{"order_id":110,"customer_id":3,"product_id":"P2","quantity":1,"order_date":"2026-12-05","status":"shipped"}
+{"order_id":111,"customer_id":2,"product_id":"P9","quantity":0,"order_date":"2026-12-05","status":"pending"}
+{"order_id":112,"customer_id":null,"product_id":"P3","quantity":1,"order_date":"2026-12-06","status":"pending"}
+{"order_id":113,"customer_id":4,"product_id":"P3","quantity":-1,"order_date":"2026-12-06","status":"shipped"}
+{"order_id":114,"customer_id":5,"product_id":"P4","quantity":1,"order_date":"2026-12-06","status":"teleported"}
+{"order_id":115,"customer_id":1,"product_id":"P1","quantity":1,"order_date":"2026-12-06","status":"shipped"}
