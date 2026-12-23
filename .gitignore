@@ -1,6 +1,11 @@
 .venv/
+
 __pycache__/
+
 lake/bronze/
 lake/silver/
 lake/gold/
 lake/_staging/
+lake/quarantine/
+
+*.crc
